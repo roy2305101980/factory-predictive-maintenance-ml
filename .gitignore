@@ -1,0 +1,10 @@
+﻿__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+.ipynb_checkpoints/
+00_SUBMIT_ONLY_*/
+01_UPLOAD_TO_*/
+DRIVE_UPLOAD_*
